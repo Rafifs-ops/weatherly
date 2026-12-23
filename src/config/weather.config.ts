@@ -1,0 +1,2 @@
+export const API_WEATHER_URL=import.meta.env.VITE_OPENMETEO_API_WEATHER_URL;
+export const API_GEOCODING_URL=import.meta.env.VITE_OPENMETEO_API_GEOCODING_URL;
